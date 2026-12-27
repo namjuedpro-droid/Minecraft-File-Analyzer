@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "minecraft-file-analyzer",
+	"version": "${version}",
+	"name": "MInecraft File Analyzer",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/minecraft-file-analyzer/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"minecraft_file_analyzer.MInecraftFileAnalyzer"
+		],
+		"client": [
+			"minecraft_file_analyzer.client.MInecraftFileAnalyzerClient"
+		]
+	},
+	"mixins": [
+		"minecraft-file-analyzer.mixins.json",
+		{
+			"config": "minecraft-file-analyzer.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
